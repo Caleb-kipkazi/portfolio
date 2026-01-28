@@ -1,0 +1,48 @@
+
+/* =========================
+   HOME / HERO SECTION
+   ========================= */
+
+#home {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Text utilities */
+.text-white-90 {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Hero image wrapper */
+.hero-image {
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid rgba(238, 110, 19, 0.2);
+}
+
+/* Ensure image fits perfectly */
+.hero-image img {
+  width: 380;
+  height: 380;
+  object-fit: cover;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  #home h1 {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-image {
+    width: 200px;
+    height: 200px;
+  }
+
+  #home {
+    text-align: center;
+  }
+}

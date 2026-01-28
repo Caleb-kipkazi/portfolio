@@ -1,0 +1,69 @@
+/* =========================
+   EDUCATION SECTION
+   ========================= */
+#education {
+  overflow-x: hidden;
+}
+
+.text-orange { color: #EE6E13; }
+
+/* Timeline Line */
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(to bottom, #EE6E13, transparent);
+  z-index: 1;
+}
+
+/* Timeline Dot */
+.timeline-dot {
+  width: 20px;
+  height: 20px;
+  background-color: #EE6E13;
+  border: 4px solid #000;
+  border-radius: 50%;
+  z-index: 2;
+  box-shadow: 0 0 10px #EE6E13;
+  transition: transform 0.3s ease;
+}
+
+/* Glassmorphic Card */
+.education-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(238, 110, 19, 0.2);
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Animation on Hover */
+.timeline-item:hover .education-card {
+  transform: scale(1.05);
+  border-color: #EE6E13;
+  box-shadow: 0 10px 30px rgba(238, 110, 19, 0.15);
+  background: rgba(238, 110, 19, 0.05);
+}
+
+.timeline-item:hover .timeline-dot {
+  transform: scale(1.5);
+  background-color: #fff;
+}
+
+.text-secondary-light {
+  color: #cccccc;
+  font-size: 0.95rem;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767px) {
+  .timeline-dot {
+    display: none;
+  }
+  .education-card {
+    text-align: left !important;
+    margin-bottom: 20px;
+  }
+}
