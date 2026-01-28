@@ -1,0 +1,40 @@
+/* =========================
+   ABOUT SECTION
+   ========================= */
+
+#about {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Accent colors */
+.text-accent {
+  color: #ee6e13;
+}
+
+.text-white-90 {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Buttons */
+.btn-accent {
+  background-color: #ee6e13;
+  color: #fff;
+  border: none;
+}
+
+.btn-accent:hover {
+  background-color: rgba(238, 110, 19, 0.9);
+  color: #fff;
+}
+
+.btn-secondary-accent {
+  background-color: #b8d943;
+  color: #000;
+  border: none;
+}
+
+.btn-secondary-accent:hover {
+  background-color: rgba(184, 217, 67, 0.9);
+  color: #000;
+}

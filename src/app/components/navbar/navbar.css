@@ -1,0 +1,54 @@
+/* Custom Orange Color Variable */
+:root {
+  --brand-orange: #EE6E13;
+}
+
+.navbar {
+  background-color: #000 !important;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+/* "My Portfolio" Logo Styling */
+.navbar-brand {
+  color: var(--brand-orange) !important;
+  font-family: 'Crimson Text', serif; /* Serif font as per screenshot */
+  line-height: 1.1;
+  font-size: 1.8rem;
+  transition: opacity 0.3s ease;
+}
+
+.navbar-brand:hover {
+  opacity: 0.8;
+}
+
+/* Nav Link Styling */
+.nav-link {
+  color: var(--brand-orange) !important;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-transform: capitalize;
+  transition: color 0.3s ease, transform 0.2s ease;
+  padding: 0.5rem 1rem;
+}
+
+/* Hover Effect: Changes to White */
+.nav-link:hover {
+  color: #ffffff !important;
+  transform: translateY(-2px); /* Subtle lift effect */
+}
+
+/* Optional: Active link styling for better UX */
+.nav-link.active {
+  color: #ffffff !important;
+  border-bottom: 2px solid var(--brand-orange);
+}
+
+/* Responsive adjustment for mobile toggler */
+.navbar-toggler {
+  border-color: var(--brand-orange);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3 baseProfile='full'%3E%3Cpath stroke='rgba(238, 110, 19, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}

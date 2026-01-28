@@ -1,0 +1,127 @@
+/* =========================
+   GENERAL
+========================= */
+.text-orange {
+  color: #ee6e13;
+}
+
+.letter-spacing-2 {
+  letter-spacing: 2px;
+}
+
+.text-white-50 {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* Accent line */
+.accent-line {
+  width: 70px;
+  height: 3px;
+  background: #ee6e13;
+  border-radius: 2px;
+}
+
+/* =========================
+   CARDS
+========================= */
+.contact-info-card,
+.contact-form-card {
+  background: #0c0c0c;
+  border-radius: 20px;
+  padding: 40px;
+  border: 1px solid rgba(238, 110, 19, 0.15);
+}
+
+/* =========================
+   CONTACT ITEMS
+========================= */
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.contact-item small {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.contact-item p {
+  color: #fff;
+  font-weight: 500;
+}
+
+/* Icon box */
+.icon-box {
+  width: 44px;
+  height: 44px;
+  background: rgba(238, 110, 19, 0.15);
+  color: #ee6e13;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+/* =========================
+   SOCIAL LINKS
+========================= */
+.social-links a {
+  font-size: 1.4rem;
+  margin-right: 18px;
+  color: rgba(255, 255, 255, 0.6);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #ee6e13;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   FORM
+========================= */
+.form-input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1.5px solid rgba(238, 110, 19, 0.2);
+  border-radius: 10px;
+  color: #fff;
+  padding: 12px 14px;
+}
+
+.form-input::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.form-input:focus {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: #ee6e13;
+  box-shadow: none;
+  color: #fff;
+}
+
+/* Button */
+.btn-accent {
+  background: #ee6e13;
+  color: #000;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-accent:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(238, 110, 19, 0.25);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .contact-info-card,
+  .contact-form-card {
+    padding: 28px;
+  }
+}
